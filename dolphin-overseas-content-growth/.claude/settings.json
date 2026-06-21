@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "prediction-immutability": {
+      "enabled": true,
+      "script": "hooks/prediction-immutability.sh"
+    },
+    "session-start": {
+      "enabled": true,
+      "script": "hooks/session-start.sh"
+    },
+    "meta-logging": {
+      "enabled": false,
+      "script": "hooks/log-event.sh"
+    }
+  }
+}

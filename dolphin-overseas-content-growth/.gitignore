@@ -1,0 +1,6 @@
+.cheat-cache/
+.cheat-secrets.json
+*.auth*
+.DS_Store
+*.tmp
+*.log
